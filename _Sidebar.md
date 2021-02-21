@@ -1,2 +1,2 @@
 **General**
-* [About](https://github.com/woutzah/ChatBrawl/wiki/Introduction)
+* [Home](https://github.com/woutzah/ChatBrawl/wiki/Home)
