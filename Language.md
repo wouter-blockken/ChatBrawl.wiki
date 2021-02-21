@@ -1,0 +1,10 @@
+Race files and the language.yml files include entries to completely customize the language of ChatBrawl. To translate blocks/items/mobs in the plugin, you'll need to do some additional configuration. Follow the steps below!
+
+1. Change the 'lang' setting to your preferred minecraft language code, they can be found on:
+   https://minecraft.gamepedia.com/Language
+
+2. Put the correct LangUtils jar in your plugins folder and let it generate a folder
+   Langutil version:
+   * [LangUtils 1.14]: https://ci.nyaacat.com/maven/com/meowj/LangUtils/2.2-SNAPSHOT/LangUtils-2.2-20191216.133812-7.jar
+   * [LangUtils 1.15]: https://ci.nyaacat.com/maven/com/meowj/LangUtils/2.3-SNAPSHOT/LangUtils-2.3-20200613.105344-4.jar
+   * [LangUtils 1.16]: http://www.mediafire.com/file/1fakhsu1z4ktgvu/LangUtils-mc1.16.1-2.4.1.jar/file
