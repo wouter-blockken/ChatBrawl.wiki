@@ -9,3 +9,6 @@ Race files and the language.yml files include entries to completely customize th
    * [LangUtils 1.15](https://ci.nyaacat.com/maven/com/meowj/LangUtils/2.3-SNAPSHOT/LangUtils-2.3-20200613.105344-4.jar)
    * [LangUtils 1.16](http://www.mediafire.com/file/1fakhsu1z4ktgvu/LangUtils-mc1.16.1-2.4.1.jar/file)
 
+3. In the generated LangUtils folder --> config.yml , make sure to add your desired language code under "LoadLanguage".
+
+4. Restart to let it load/generate your language, now it should work!
