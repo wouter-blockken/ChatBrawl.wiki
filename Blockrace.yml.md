@@ -1,0 +1,62 @@
+```yaml
+#turn this race on/off
+enabled: true
+
+#The chance of this race occuring
+chance: 10
+
+#The duration of this plugin in seconds
+# !!!Needs to be lower than the event
+duration: 900
+
+#list of blocks players need to mine, you can add as many entries as you like
+#make sure to use a unique identifier when adding! (1 in this example)
+blocks:
+  1:
+    #Block to be mined, materials can be found on:
+    #https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+    block: COBBLESTONE
+
+    #amount to be mined
+    amount: 5
+
+    #list of rewards for this entry, one of them will be executed
+    #when someone wins
+    rewards:
+      - 1
+      - 2
+enable-firework: true
+enable-actionbar: true
+broadcast:
+  center-messages: false
+  enable-start: true
+  enable-end: true
+sound:
+  enabled: true
+  begin-race: BLOCK_ANVIL_PLACE
+  end-race: BLOCK_NOTE_BLOCK_PLING
+language:
+  actionbar: '&6&oBlock Race &7&l>> &fMine &b<amount> &fx &b<block>'
+  start:
+    - ' \n'
+    - '&7&l>&m=======&r&7{ &7(&e!&7) &6Block Race &7(&e!&7) &7}&m=======&r&7&l>\n'
+    - ' \n'
+    - ' &fMine the following blocks:\n'
+    - ' \n'
+    - '       &b<amount> &fx &b<block>\n'
+    - ' \n'
+    - '&7&l>&m===========================&r&7&l>\n'
+    - ' '
+  ended:
+    - '&7The &6Block Race &7ended without a winner!'
+  winner:
+    - ' \n'
+    - '&7&l>&m======&r&7{ &7(&e*&7) &6Block Race Winner &7(&e*&7) &7}&m=====&r&7&l>\n'
+    - ' \n'
+    - ' &fCongrats! &b<player> &fwas the fastest!\n'
+    - ' \n'
+    - '&7&l>&m==============================&r&7&l>\n'
+    - ' '
+  winner-personal: '&7you won the &eBlock Race&7!'
+
+```
