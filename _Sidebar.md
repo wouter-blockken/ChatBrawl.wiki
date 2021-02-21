@@ -15,3 +15,12 @@
 
 **Usage:**
 * [Commands & Permissions](https://github.com/woutzah/ChatBrawl/wiki/Commands.yml)
+
+**Language**
+* [Language support](https://github.com/woutzah/ChatBrawl/wiki/Language)
+
+**PAPI Placeholders**
+* [Placeholder overview](https://github.com/woutzah/ChatBrawl/wiki/Placeholders)
+
+**Tutorials**
+* [Video's](https://github.com/woutzah/ChatBrawl/wiki/Tutorials)
