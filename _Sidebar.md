@@ -11,6 +11,7 @@
 * [Huntrace.yml](https://github.com/woutzah/ChatBrawl/wiki/Huntrace.yml)
 * [Quizrace.yml](https://github.com/woutzah/ChatBrawl/wiki/Quizrace.yml)
 * [Scramblerace.yml](https://github.com/woutzah/ChatBrawl/wiki/Scramblerace.yml)
+* [Rewards.yml](https://github.com/woutzah/ChatBrawl/wiki/Rewards.yml)
 
 **Usage:**
-* [Commands & Perms](https://github.com/woutzah/ChatBrawl/wiki/Commands.yml)
+* [Commands & Permissions](https://github.com/woutzah/ChatBrawl/wiki/Commands.yml)
