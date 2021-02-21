@@ -9,7 +9,7 @@ chance: 10
 # !!!Needs to be lower than the event
 duration: 900
 
-#list of blocks players need to mine, you can add as many entries as you like
+#list of fish/objects players need to catch, you can add as many entries as you like
 #make sure to use a unique identifier when adding! (1 in this example)
 fish:
   1:
