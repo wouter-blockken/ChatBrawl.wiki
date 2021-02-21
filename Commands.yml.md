@@ -1,6 +1,7 @@
 |        Commands        |   Permissions  |                  Description                 |
 |:----------------------:|:--------------:|:--------------------------------------------:|
 |                        | cb.default     | Needed to see ChatBrawl broadcasts           |
+|                        | cb.admin       | Access to all plugin commands                |
 | /chatbrawl help        | /              | Show help message                            |
 | /chatbrawl current     | cb.current     | See info about the current ongoing race      |
 | /chatbrawl discord     | /              | Invitelink to the Woolly Development discord |
