@@ -1,4 +1,5 @@
-`plugin-prefix: '&6&lCB &7&l>> &r'
+```yaml
+plugin-prefix: '&6&lCB &7&l>> &r'
 auto-create-races: true
 race-delay: 1200
 notify-on-login: true
@@ -18,4 +19,5 @@ mysql:
   port: '3306'
   database: 'chatbrawl'
   username: 'root'
-  password: 'wouter'`
+  password: 'wouter'
+```
