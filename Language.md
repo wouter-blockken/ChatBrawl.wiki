@@ -1,5 +1,4 @@
-Race files and the language.yml files include entries to completely customize the language of ChatBrawl. To translate blocks/items/mobs in the plugin, you'll need to do some additional configuration. Follow the steps below!
-
+Race files and the language.yml files include entries to completely customize the language of ChatBrawl (hexcolors are supported). To translate blocks/items/mobs in the plugin, you'll need to do some additional configuration. Follow the steps below!
 1. Change the 'lang' setting in the language.yml file to your preferred minecraft language code, they can be found on:
    https://minecraft.gamepedia.com/Language
 
