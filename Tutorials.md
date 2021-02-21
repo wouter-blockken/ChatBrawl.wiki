@@ -1,5 +1,3 @@
 **BarberCraft:**
 
-<figure class="video_container">
-  <iframe src="https://www.youtube.com/watch?v=11KzWRFIWKk&feature=emb_logo" frameborder="0" allowfullscreen="true"> </iframe>
-</figure>
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/11KzWRFIWKk/0.jpg)](http://www.youtube.com/watch?v=11KzWRFIWKk "Video Title")
