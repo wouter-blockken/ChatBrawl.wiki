@@ -16,9 +16,6 @@ words:
     #word players need to type
     word: Woolly Development
 
-    #amount to be mined
-    amount: 5
-
     #list of rewards for this entry, one of them will be executed
     #when someone wins
     rewards:
